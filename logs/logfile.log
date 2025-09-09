@@ -1,0 +1,4 @@
+2025-09-05 18:29:30 INFO  Log4j:10 - *** ExampleTest TEST START ***
+2025-09-05 18:29:30 INFO  Log4j:14 - *** ExampleTest TEST END ***
+2025-09-05 19:37:49 INFO  Log4j:10 - *** ExampleTest TEST START ***
+2025-09-05 19:37:49 INFO  Log4j:14 - *** ExampleTest TEST END ***
