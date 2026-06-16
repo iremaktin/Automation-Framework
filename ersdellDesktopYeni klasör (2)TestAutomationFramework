@@ -1,4 +1,0 @@
-[33ma452075[m[33m ([m[1;36mHEAD[m[33m -> [m[1;32mmaster[m[33m, [m[1;31morigin/master[m[33m, [m[1;31morigin/HEAD[m[33m)[m Fix Java version compatibility and add SLF4J bridge dependency
-[33m8b5680b[m Update base test automation framework with logging reporting retry logic and config improvements
-[33m555dc0e[m Create README.md
-[33md19e02c[m Initial commit
